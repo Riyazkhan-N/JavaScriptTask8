@@ -1,0 +1,62 @@
+h1 {
+    text-align: center;
+}
+
+.searchBox {
+    text-align: center;
+    margin: 20px;
+}
+
+.searchBox input {
+    width: 250px;
+    padding: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#categoryButtons {
+    text-align: center;
+    margin: 20px;
+}
+
+.sortBox {
+    text-align: center;
+    margin: 20px;
+}
+
+#productCount {
+    text-align: center;
+}
+
+.apicard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 150px;
+    height: 180px;
+    object-fit: contain;
+}
+
+.card h3 {
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+}
